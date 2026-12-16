@@ -1,0 +1,25 @@
+# Core
+python-dotenv
+
+# LangChain (Step 1)
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-groq
+langchain-google-genai
+
+# RAG (Step 2)
+chromadb
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+pypdf
+
+# LangGraph (Step 4)
+langgraph
+
+# Deployment (later)
+fastapi
+uvicorn
+streamlit
